@@ -1,7 +1,7 @@
-import { provideRxDB } from '@aiao/rxdb-angular';
+import { provideAiaoRx } from '@aiao/rx-angular';
 import { ApplicationConfig, provideZonelessChangeDetection } from '@angular/core';
-import { getRxdb } from './todo';
+import { getAiaoRx } from './todo';
 
 export const appConfig: ApplicationConfig = {
-  providers: [provideZonelessChangeDetection(), provideRxDB(getRxdb)]
+  providers: [provideZonelessChangeDetection(), provideAiaoRx(getAiaoRx)]
 };

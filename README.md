@@ -1,6 +1,6 @@
 # Todo（Angular）
 
-最小可运行的 RxDB + wa-sqlite Todo 示例，对应仓库 README「5 分钟跑通」。
+最小可运行的 AiaoRX（`@aiao/rx` 0.0.30） + wa-sqlite Todo 示例，对应 [aiao-io/aiao](https://github.com/aiao-io/aiao) 的入门示例。
 
 - 装饰器实体 `Todo`（一份声明同时生成表、类型与 Repository）
 - wa-sqlite 浏览器内 SQLite（OPFS / IndexedDB 持久化，Worker 运行）
@@ -9,10 +9,14 @@
 
 ## 本地运行
 
+本示例已在 Node.js 26 下验证。
+
 ```bash
 npm install
 npm run dev
 ```
+
+从旧版示例升级时，本地数据库会在首次打开时自动迁移。数据库名称仍为 `todo`，已有待办事项会保留。升级后旧版本无法打开已迁移的数据库，详见[迁移指南](https://rx.aiao.io/docs/migration/package-rename)。
 
 ## StackBlitz
 

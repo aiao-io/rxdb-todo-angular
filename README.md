@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-从旧版示例升级时，本地数据库会在首次打开时自动迁移。数据库名称仍为 `todo`，已有待办事项会保留。升级后旧版本无法打开已迁移的数据库，详见[迁移指南](https://rx.aiao.io/docs/migration/package-rename)。
+从旧版示例升级时，本地数据库会在首次打开时自动迁移。数据库名称仍为 `todo`，已有待办事项会保留。升级后旧版本无法打开已迁移的数据库，详见[迁移指南](https://github.com/aiao-io/aiao/blob/v0.0.30/website/docs/migration/package-rename.md)。
 
 ## StackBlitz
 

@@ -9,16 +9,16 @@
     "build": "ng build"
   },
   "dependencies": {
-    "@aiao/rxdb": "^0.0.26",
-    "@aiao/rxdb-adapter-wa-sqlite": "^0.0.26",
-    "@aiao/rxdb-angular": "^0.0.26",
-    "@aiao/rxdb-plugin-graph": "^0.0.26",
-    "@aiao/utils": "^0.0.26",
-    "@angular/common": "22.1.6",
-    "@angular/compiler": "22.1.6",
-    "@angular/core": "22.1.6",
-    "@angular/forms": "22.1.6",
-    "@angular/platform-browser": "22.1.6",
+    "@aiao/rx": "^0.0.30",
+    "@aiao/rx-adapter-wa-sqlite": "^0.0.30",
+    "@aiao/rx-angular": "^0.0.30",
+    "@aiao/rx-plugin-graph": "^0.0.30",
+    "@aiao/utils": "^0.0.30",
+    "@angular/common": "22.3.3",
+    "@angular/compiler": "22.3.3",
+    "@angular/core": "22.3.3",
+    "@angular/forms": "22.3.3",
+    "@angular/platform-browser": "22.3.3",
     "comlink": "^4.4.2",
     "ngxtension": "^7.0.1",
     "rxjs": "~7.8.2",
@@ -26,9 +26,9 @@
     "wa-sqlite": "https://codeload.github.com/rhashimoto/wa-sqlite/tar.gz/2bf1c59d89eb6497535a4217bc62fec68a0bb994"
   },
   "devDependencies": {
-    "@angular/build": "22.1.6",
-    "@angular/cli": "22.1.6",
-    "@angular/compiler-cli": "22.1.6",
+    "@angular/build": "22.3.1",
+    "@angular/cli": "22.3.1",
+    "@angular/compiler-cli": "22.3.3",
     "typescript": "~6.0.3"
   }
 }

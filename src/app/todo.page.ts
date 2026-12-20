@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, signal } from '@angular/core';
-import type { EntityStaticType } from '@aiao/rxdb';
-import { useFindAll, useRxDB } from '@aiao/rxdb-angular';
+import type { EntityStaticType } from '@aiao/rx';
+import { useFindAll, useAiaoRx } from '@aiao/rx-angular';
 import { FormsModule } from '@angular/forms';
 import { Todo } from './todo';
 
@@ -14,7 +14,7 @@ type Filter = 'all' | 'active' | 'completed';
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class TodoPage {
-  readonly rxdb = useRxDB();
+  readonly rx = useAiaoRx();
   readonly filters: Filter[] = ['all', 'active', 'completed'];
   readonly title = signal('');
   readonly filter = signal<Filter>('all');
@@ -62,11 +62,11 @@ export class TodoPage {
     const done = this.allCompleted();
     const targets = this.todos.value().filter(todo => todo.completed === done);
     for (const todo of targets) todo.completed = !done;
-    await this.rxdb.entityManager.saveMany(targets);
+    await this.rx.entityManager.saveMany(targets);
   }
 
   async clearCompleted() {
-    await this.rxdb.entityManager.removeMany(this.completedTodos());
+    await this.rx.entityManager.removeMany(this.completedTodos());
   }
 
   setFilter(filter: Filter) {

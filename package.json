@@ -6,14 +6,16 @@
     "ng": "ng",
     "dev": "ng serve",
     "start": "ng serve",
-    "build": "ng build"
+    "build": "ng build",
+    "preview": "vite preview --outDir dist/todo/browser --port 4173 --strictPort",
+    "test": "playwright test"
   },
   "dependencies": {
-    "@aiao/rx": "^0.0.30",
-    "@aiao/rx-adapter-wa-sqlite": "^0.0.30",
-    "@aiao/rx-angular": "^0.0.30",
-    "@aiao/rx-plugin-graph": "^0.0.30",
-    "@aiao/utils": "^0.0.30",
+    "@aiao/rx": "^0.0.33",
+    "@aiao/rx-adapter-wa-sqlite": "^0.0.33",
+    "@aiao/rx-angular": "^0.0.33",
+    "@aiao/rx-plugin-graph": "^0.0.33",
+    "@aiao/utils": "^0.0.33",
     "@angular/common": "22.3.3",
     "@angular/compiler": "22.3.3",
     "@angular/core": "22.3.3",
@@ -29,6 +31,8 @@
     "@angular/build": "22.3.1",
     "@angular/cli": "22.3.1",
     "@angular/compiler-cli": "22.3.3",
-    "typescript": "~6.0.3"
+    "@playwright/test": "1.66.1",
+    "typescript": "~6.0.3",
+    "vite": "8.3.8"
   }
 }
